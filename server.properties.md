@@ -194,13 +194,6 @@ default: 2
 
 note: other providers may have negative impact on server's performance
 
-### async-compression
-enable async compression
-
-adds half/one tick delay, less cpu load on main thread
-
-note: since the 1.16.100 update all packets are batched on another thread and this setting has no use
-
 ### compression-level
 Zlib compression level for sent packets (0-9)
 
@@ -310,8 +303,6 @@ enable the end dimension and end portals
 
 ### low-profile-server-mode
 disable some features
-
-recommended to keep this disabled
 
 ### do-not-tick-worlds
 list of worlds where random block ticking is disabled
