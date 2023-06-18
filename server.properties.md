@@ -485,3 +485,6 @@ Enabling compatibility with the WaterdogPE proxy (to obtain the client's real IP
 
 ### use-client-spectator
 Enabling client-side spectator mode for players on version 1.19.30 and above.
+
+### compression-threshold
+don't compress batch packets smaller than this (Zlib only)
